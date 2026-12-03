@@ -147,7 +147,7 @@ footer p { margin: 0; max-width: 75ch; }
       <p class="sub">The best-reviewed titles on the big US streamers, and what landed this month.</p>
     </div>
     <div>
-      <div class="stamp">Data checked <b>Dec 2, 2026</b><span class="tl"><br>Today is <b id="today"></b></span></div>
+      <div class="stamp">Data checked <b>Dec 3, 2026</b><span class="tl"><br>Today is <b id="today"></b></span></div>
       <nav class="jump" aria-label="Sections"><a href="#top">Top rated</a><a href="#new">New this month</a></nav>
     </div>
   </header>
@@ -284,7 +284,7 @@ var TOP = [
   { t: "Elle", sub: "Season 1", type: "show", p: "Prime Video", g: ["Comedy", "Drama"], s: 56, est: 1 },
   { t: "Hokum", sub: "2026", type: "movie", p: "Hulu", g: ["Horror", "Suspense"], s: 96, est: 1, added: "2026-10-11" },
   { t: "Carrie", sub: "Season 1", type: "show", p: "Prime Video", g: ["Horror", "Drama"], s: 85, added: "2026-10-11" },
-  { t: "East of Eden", sub: "Limited series", type: "show", p: "Netflix", g: ["Drama"], s: 88, added: "2026-10-12" },
+  { t: "East of Eden", sub: "Limited series", type: "show", p: "Netflix", g: ["Drama"], s: 87, added: "2026-10-12" },
   { t: "Below", sub: "Limited series", type: "show", p: "Netflix", g: ["Suspense", "Horror"], s: 87, added: "2026-10-12" },
   { t: "Disclosure Day", sub: "2026", type: "movie", p: "Peacock", g: ["Sci-Fi", "Suspense"], s: 80, added: "2026-10-12" },
   { t: "War", sub: "Season 1", type: "show", p: "HBO Max", g: ["Drama"], s: 85, added: "2026-10-12" },
@@ -342,6 +342,9 @@ var TOP = [
   { t: "Reacher", sub: "Season 4", type: "show", p: "Prime Video", g: ["Action", "Suspense"], s: 92, est: 1, added: "2026-11-22" },
   { t: "The Boys", sub: "Season 5", type: "show", p: "Prime Video", g: ["Action", "Comedy"], s: 92, est: 1, added: "2026-11-22" },
   { t: "The Fall and Rise of Reggie Dinkins", sub: "Season 1", type: "show", p: "Peacock", g: ["Comedy"], s: 97, added: "2026-11-30" },
+  { t: "Industry", sub: "Season 4", type: "show", p: "HBO Max", g: ["Drama"], s: 96, added: "2026-12-03" },
+  { t: "Sugar", sub: "Season 2", type: "show", p: "Apple TV", g: ["Suspense", "Drama"], s: 97, added: "2026-12-03" },
+  { t: "The Boroughs", sub: "Season 1", type: "show", p: "Netflix", g: ["Sci-Fi", "Suspense"], s: 96, added: "2026-12-03" },
 ];
 
 var NEW = [
@@ -352,6 +355,7 @@ var NEW = [
   { d: "2026-12-02", t: "In a Holidaze", type: "movie", p: "Netflix", g: ["Romance", "Comedy"], b: "A woman stuck in a Christmas time loop has to confess her feelings to a crush.", added: "2026-12-01" },
   { d: "2026-12-02", t: "World War II: Behind Enemy Lines", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama"], b: "A docuseries narrated by Josh Brolin following one US Army unit from D-Day to V-E Day.", added: "2026-12-01" },
   { d: "2026-12-03", t: "Pride and Prejudice", sub: "Season 1", type: "show", p: "Netflix", g: ["Romance", "Drama"], b: "A six-part adaptation of the Jane Austen novel with Emma Corrin and Jack Lowden.", added: "2026-12-01" },
+  { d: "2026-12-03", t: "My Crazy Feminist Girlfriend", type: "movie", p: "Netflix", g: ["Romance", "Comedy"], b: "A rom-com in which a man's ex becomes an outspoken feminist and the two clash over love and rights.", added: "2026-12-03" },
   { d: "2026-12-04", t: "Selling Sunset", sub: "Season 10", type: "show", p: "Netflix", g: ["Drama"], b: "The real-estate reality series returns with new and returning agents.", added: "2026-12-01" },
   { d: "2026-12-04", t: "14th", type: "movie", p: "Netflix", g: ["Drama"], b: "Ava DuVernay's documentary examines the 14th Amendment and the question of who belongs.", added: "2026-12-01" },
   { d: "2026-12-04", t: "Love Is Blind: South Africa", sub: "Season 1", type: "show", p: "Netflix", g: ["Romance"], b: "The first African edition of the dating reality series.", added: "2026-12-02" },
@@ -364,9 +368,14 @@ var NEW = [
   { d: "2026-12-11", t: "In Waves", type: "movie", p: "Netflix", g: ["Animation", "Drama"], b: "An animated drama about two teens in surf culture who face a tragedy.", added: "2026-12-01" },
   { d: "2026-12-11", t: "Timberlake", sub: "Season 1", type: "show", p: "Apple TV", g: ["Drama"], b: "A four-part documentary on Justin Timberlake's life and career using archival footage and interviews.", added: "2026-12-01" },
   { d: "2026-12-11", t: "Tantara", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama", "Romance"], b: "A Korean drama set in 1970s showbiz, with Song Hye-kyo and Gong Yoo, released in three parts.", added: "2026-12-02" },
+  { d: "2026-12-16", t: "The Cage", sub: "Season 2", type: "show", p: "Netflix", g: ["Drama", "Action"], b: "An MMA fighter faces jealousy and rivalry that threaten to bring him down.", added: "2026-12-03" },
+  { d: "2026-12-16", t: "The Faithful Gathering", type: "movie", p: "Netflix", g: ["Comedy"], b: "A young couple hosts a small group and ends up with chaos, blending stand-up and fiction.", added: "2026-12-03" },
   { d: "2026-12-17", t: "Ted: The Animated Series", sub: "Season 1", type: "show", p: "Peacock", g: ["Animation", "Comedy"], b: "An animated comedy series based on the Ted franchise.", added: "2026-12-01" },
   { d: "2026-12-18", t: "Frisco King", sub: "Season 1", type: "show", p: "Paramount+", g: ["Drama"], b: "A new Paramount+ series starring Samuel L. Jackson; plot details are limited so far.", added: "2026-12-01" },
   { d: "2026-12-18", t: "Ray Gunn", type: "movie", p: "Netflix", g: ["Animation", "Sci-Fi"], b: "Brad Bird's animated retrofuture detective story, with voices including Sam Rockwell and Scarlett Johansson.", added: "2026-12-01" },
+  { d: "2026-12-18", t: "Another Disaster Holiday", type: "movie", p: "Netflix", g: ["Comedy", "Family"], b: "A jinxed dad plans to crash his ex's vacation using his wife's babymoon as cover.", added: "2026-12-03" },
+  { d: "2026-12-18", t: "Maestro in Blue", sub: "Season 4", type: "show", p: "Netflix", g: ["Drama"], b: "On the island of Paxos, Sofia's criminal dealings put her family on a collision course with a grieving widow.", added: "2026-12-03" },
+  { d: "2026-12-20", t: "The Åre Murders", sub: "Season 2", type: "show", p: "Netflix", g: ["Suspense", "Drama"], b: "Two investigators look into the death of a polarizing businesswoman.", added: "2026-12-03" },
   { d: "2026-12-23", t: "The Further Mis-Adventures of Cliff Booth", type: "movie", p: "Netflix", g: ["Comedy", "Drama"], b: "Brad Pitt's stuntman returns in 1977 Los Angeles in a follow-up to Once Upon a Time... in Hollywood.", added: "2026-12-01" },
   { d: "2026-12-24", t: "Emily in Paris", sub: "Season 6", type: "show", p: "Netflix", g: ["Comedy", "Romance"], b: "The final season, with Emily traveling to Greece and Monaco.", added: "2026-12-01" },
   { d: "2026-12-25", t: "Harry Potter and the Philosopher's Stone", sub: "Season 1", type: "show", p: "HBO Max", g: ["Fantasy", "Family"], b: "HBO's new television adaptation of the first Harry Potter book.", added: "2026-12-01" }
@@ -381,6 +390,9 @@ var PLATS = ["Netflix", "HBO Max", "Prime Video", "Hulu", "Disney+", "Apple TV",
 var TMDB_KEY = "66304acc3bb345483943df68774b3433";
 
 var DESC = {
+  "Industry": "A drama about ambitious young finance professionals, now in its fourth season.",
+  "Sugar": "Colin Farrell stars as a private detective in a stylish noir-flavored Apple series, now in its second season.",
+  "The Boroughs": "An eight-episode Netflix sci-fi series from the creators of Stranger Things.",
   "The Fall and Rise of Reggie Dinkins": "A new Peacock comedy series, praised by critics; plot details are limited so far.",
   "Yellowjackets": "The survival drama reaches its final season as the survivors try to bury their secrets.",
   "The Pitt": "A fast-paced medical drama following a single grueling shift in a Pittsburgh emergency department.",
