@@ -147,7 +147,7 @@ footer p { margin: 0; max-width: 75ch; }
       <p class="sub">The best-reviewed titles on the big US streamers, and what landed this month.</p>
     </div>
     <div>
-      <div class="stamp">Data checked <b>Dec 4, 2026</b><span class="tl"><br>Today is <b id="today"></b></span></div>
+      <div class="stamp">Data checked <b>Dec 5, 2026</b><span class="tl"><br>Today is <b id="today"></b></span></div>
       <nav class="jump" aria-label="Sections"><a href="#top">Top rated</a><a href="#new">New this month</a></nav>
     </div>
   </header>
@@ -345,6 +345,8 @@ var TOP = [
   { t: "Industry", sub: "Season 4", type: "show", p: "HBO Max", g: ["Drama"], s: 96, added: "2026-12-03" },
   { t: "Sugar", sub: "Season 2", type: "show", p: "Apple TV", g: ["Suspense", "Drama"], s: 97, added: "2026-12-03" },
   { t: "The Boroughs", sub: "Season 1", type: "show", p: "Netflix", g: ["Sci-Fi", "Suspense"], s: 96, added: "2026-12-03" },
+  { t: "Star Wars: Maul \u2013 Shadow Lord", sub: "Season 1", type: "show", p: "Disney+", g: ["Animation", "Sci-Fi", "Action"], s: 98, est: 1, added: "2026-12-05" },
+  { t: "Margo's Got Money Troubles", sub: "Season 1", type: "show", p: "Apple TV", g: ["Comedy", "Drama"], s: 96, est: 1, added: "2026-12-05" }
 ];
 
 var NEW = [
@@ -389,7 +391,16 @@ var NEW = [
   { d: "2026-12-16", t: "Beast Games", sub: "Season 3", type: "show", p: "Prime Video", g: ["Drama"], b: "The large-scale competition series returns for a third season.", added: "2026-12-04" },
   { d: "2026-12-21", t: "Alien: Romulus", type: "movie", p: "HBO Max", g: ["Sci-Fi", "Horror"], b: "The Alien franchise entry about young colonists facing a deadly creature arrives on HBO Max.", added: "2026-12-04" },
   { d: "2026-12-27", t: "The Rivals of Amziah King", type: "movie", p: "Hulu", g: ["Drama", "Action"], b: "A neo-western starring Matthew McConaughey, streaming after its theatrical release earlier this year.", added: "2026-12-04" },
-  { d: "2026-12-28", t: "Mortal Kombat II", type: "movie", p: "Prime Video", g: ["Action", "Fantasy"], b: "The fighting-game sequel arrives on Prime Video.", added: "2026-12-04" }
+  { d: "2026-12-28", t: "Mortal Kombat II", type: "movie", p: "Prime Video", g: ["Action", "Fantasy"], b: "The fighting-game sequel arrives on Prime Video.", added: "2026-12-04" },
+  { d: "2026-12-04", t: "Diary of a Wimpy Kid Christmas: The Getaway", type: "movie", p: "Disney+", g: ["Animation", "Comedy", "Family"], b: "A holiday-season animated outing for the Heffley family, premiering on Disney+.", added: "2026-12-05" },
+  { d: "2026-12-05", t: "Dr. Seuss' The Grinch", type: "movie", p: "Netflix", g: ["Animation", "Family", "Comedy"], b: "The animated holiday tale of a grump who tries to spoil Christmas for the town below.", added: "2026-12-05" },
+  { d: "2026-12-07", t: "You, Me & Tuscany", type: "movie", p: "Netflix", g: ["Romance", "Comedy"], b: "A romantic comedy set in Tuscany; plot details are limited so far.", added: "2026-12-05" },
+  { d: "2026-12-07", t: "C.B. Strike: The Running Grave", type: "show", p: "HBO Max", g: ["Suspense", "Drama"], b: "The next case for private detective Cormoran Strike and his partner arrives on HBO Max.", added: "2026-12-05" },
+  { d: "2026-12-07", t: "Batman: Knightfall Part 1", type: "movie", p: "HBO Max", g: ["Animation", "Action"], b: "An animated Batman story arriving on HBO Max; plot details are limited so far.", added: "2026-12-05" },
+  { d: "2026-12-11", t: "GARFIELD", type: "movie", p: "Paramount+", g: ["Animation", "Family", "Comedy"], b: "The lasagna-loving orange cat arrives on Paramount+ in a family animated film.", added: "2026-12-05" },
+  { d: "2026-12-11", t: "Jean-Michel Basquiat", type: "movie", p: "Netflix", g: ["Drama"], b: "A documentary about the artist Jean-Michel Basquiat.", added: "2026-12-05" },
+  { d: "2026-12-15", t: "Upload", sub: "Season 4", type: "show", p: "Hulu", g: ["Sci-Fi", "Comedy"], b: "The afterlife-in-the-cloud comedy returns for a fourth season.", added: "2026-12-05" },
+  { d: "2026-12-16", t: "Luther", sub: "Seasons 1-5", type: "show", p: "HBO Max", g: ["Suspense", "Drama"], b: "The full run of the British detective crime drama joins HBO Max.", added: "2026-12-05" }
 ];
 
 var GENRES = ["Drama", "Comedy", "Suspense", "Horror", "Sci-Fi", "Action", "Animation", "Romance", "Fantasy", "Family"];
@@ -401,6 +412,8 @@ var PLATS = ["Netflix", "HBO Max", "Prime Video", "Hulu", "Disney+", "Apple TV",
 var TMDB_KEY = "66304acc3bb345483943df68774b3433";
 
 var DESC = {
+  "Star Wars: Maul \u2013 Shadow Lord": "An animated Star Wars series following the former Sith Lord Maul.",
+  "Margo's Got Money Troubles": "A comedy-drama about a young woman scrambling to make ends meet.",
   "Industry": "A drama about ambitious young finance professionals, now in its fourth season.",
   "Sugar": "Colin Farrell stars as a private detective in a stylish noir-flavored Apple series, now in its second season.",
   "The Boroughs": "An eight-episode Netflix sci-fi series from the creators of Stranger Things.",
