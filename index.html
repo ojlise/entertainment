@@ -147,7 +147,7 @@ footer p { margin: 0; max-width: 75ch; }
       <p class="sub">The best-reviewed titles on the big US streamers, and what landed this month.</p>
     </div>
     <div>
-      <div class="stamp">Data checked <b>Dec 14, 2026</b><span class="tl"><br>Today is <b id="today"></b></span></div>
+      <div class="stamp">Data checked <b>Dec 15, 2026</b><span class="tl"><br>Today is <b id="today"></b></span></div>
       <nav class="jump" aria-label="Sections"><a href="#top">Top rated</a><a href="#new">New this month</a></nav>
     </div>
   </header>
@@ -355,6 +355,9 @@ var TOP = [
   { t: "A Good Girl's Guide to Murder", sub: "Season 2", type: "show", p: "Netflix", g: ["Suspense", "Drama"], s: 88, added: "2026-12-07" },
   { t: "In Waves", sub: "2026", type: "movie", p: "Netflix", g: ["Animation", "Drama"], s: 90, added: "2026-12-11" },
   { t: "Ray Gunn", sub: "2026", type: "movie", p: "Netflix", g: ["Animation", "Sci-Fi"], s: 92, added: "2026-12-11" },
+  { t: "Three Identical Strangers", sub: "2018", type: "movie", p: "Netflix", g: ["Drama"], s: 96, added: "2026-12-15" },
+  { t: "Edward Scissorhands", sub: "1990", type: "movie", p: "Netflix", g: ["Fantasy", "Romance"], s: 93, added: "2026-12-15" },
+  { t: "Shrek", sub: "2001", type: "movie", p: "Netflix", g: ["Animation", "Comedy", "Family"], s: 89, added: "2026-12-15" },
   { t: "Upload", sub: "Season 4", type: "show", p: "Hulu", g: ["Sci-Fi", "Comedy"], s: 80, added: "2026-12-14" },
   { t: "Mortal Kombat II", sub: "2026", type: "movie", p: "Prime Video", g: ["Action", "Fantasy"], s: 63, added: "2026-12-14" }
 ];
@@ -377,14 +380,14 @@ var NEW = [
   { d: "2026-12-10", t: "The Murder of JonBenét Ramsey", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama", "Suspense"], b: "A dramatization of the Ramsey family before and after the 1996 murder, starring Melissa McCarthy and Clive Owen.", added: "2026-12-01" },
   { d: "2026-12-10", t: "Longlegs", type: "movie", p: "Netflix", g: ["Horror", "Suspense"], b: "A rookie FBI agent hunts a serial killer played by Nicolas Cage.", added: "2026-12-01" },
   { d: "2026-12-11", t: "Bad Day", type: "movie", p: "Netflix", g: ["Comedy"], b: "Cameron Diaz stars as a single mom trying to keep a promise to her daughter on a chaotic day.", added: "2026-12-01" },
-  { d: "2026-12-11", t: "In Waves", type: "movie", p: "Netflix", g: ["Animation", "Drama"], b: "An animated drama about two teens in surf culture who face a tragedy.", added: "2026-12-01" },
+  { d: "2026-12-11", t: "In Waves", type: "movie", p: "Netflix", g: ["Animation", "Drama"], b: "An animated drama about two teens in surf culture who face a tragedy.", s: 90, added: "2026-12-01" },
   { d: "2026-12-11", t: "Timberlake", sub: "Season 1", type: "show", p: "Apple TV", g: ["Drama"], b: "A four-part documentary on Justin Timberlake's life and career using archival footage and interviews.", added: "2026-12-01" },
   { d: "2026-12-11", t: "Tantara", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama", "Romance"], b: "A Korean drama set in 1970s showbiz, with Song Hye-kyo and Gong Yoo, released in three parts.", added: "2026-12-02" },
   { d: "2026-12-16", t: "The Cage", sub: "Season 2", type: "show", p: "Netflix", g: ["Drama", "Action"], b: "An MMA fighter faces jealousy and rivalry that threaten to bring him down.", added: "2026-12-03" },
   { d: "2026-12-16", t: "The Faithful Gathering", type: "movie", p: "Netflix", g: ["Comedy"], b: "A young couple hosts a small group and ends up with chaos, blending stand-up and fiction.", added: "2026-12-03" },
   { d: "2026-12-17", t: "Ted: The Animated Series", sub: "Season 1", type: "show", p: "Peacock", g: ["Animation", "Comedy"], b: "An animated comedy series based on the Ted franchise.", added: "2026-12-01" },
   { d: "2026-12-18", t: "Frisco King", sub: "Season 1", type: "show", p: "Paramount+", g: ["Drama"], b: "A new Paramount+ series starring Samuel L. Jackson; plot details are limited so far.", added: "2026-12-01" },
-  { d: "2026-12-18", t: "Ray Gunn", type: "movie", p: "Netflix", g: ["Animation", "Sci-Fi"], b: "Brad Bird's animated retrofuture detective story, with voices including Sam Rockwell and Scarlett Johansson.", added: "2026-12-01" },
+  { d: "2026-12-18", t: "Ray Gunn", type: "movie", p: "Netflix", g: ["Animation", "Sci-Fi"], b: "Brad Bird's animated retrofuture detective story, with voices including Sam Rockwell and Scarlett Johansson.", s: 92, added: "2026-12-01" },
   { d: "2026-12-18", t: "Another Disaster Holiday", type: "movie", p: "Netflix", g: ["Comedy", "Family"], b: "A jinxed dad plans to crash his ex's vacation using his wife's babymoon as cover.", added: "2026-12-03" },
   { d: "2026-12-18", t: "Maestro in Blue", sub: "Season 4", type: "show", p: "Netflix", g: ["Drama"], b: "On the island of Paxos, Sofia's criminal dealings put her family on a collision course with a grieving widow.", added: "2026-12-03" },
   { d: "2026-12-20", t: "The Åre Murders", sub: "Season 2", type: "show", p: "Netflix", g: ["Suspense", "Drama"], b: "Two investigators look into the death of a polarizing businesswoman.", added: "2026-12-03" },
@@ -467,7 +470,10 @@ var NEW = [
   { d: "2026-12-18", t: "Beyond Society", type: "movie", p: "Netflix", g: ["Drama"], b: "A documentary about the 1972 Andes plane crash and its survivors.", added: "2026-12-14" },
   { d: "2026-12-16", t: "Give Me Some Sugah", type: "movie", p: "Netflix", g: ["Comedy", "Drama"], b: "A story about a Chicago woman who opens a bakery, inspired by true events.", added: "2026-12-14" },
   { d: "2026-12-18", t: "Raising the Cannons", sub: "Season 1", type: "show", p: "Netflix", g: ["Comedy"], b: "A reality series following Nick Cannon and his family life.", added: "2026-12-14" },
-  { d: "2026-12-23", t: "CSI: Miami", sub: "Seasons 6-10", type: "show", p: "Hulu", g: ["Suspense", "Drama"], b: "Five more seasons of the crime procedural join Hulu.", added: "2026-12-13" }
+  { d: "2026-12-23", t: "CSI: Miami", sub: "Seasons 6-10", type: "show", p: "Hulu", g: ["Suspense", "Drama"], b: "Five more seasons of the crime procedural join Hulu.", added: "2026-12-13" },
+  { d: "2026-12-15", t: "Scrambled", type: "movie", p: "Netflix", g: ["Comedy"], b: "A 2023 comedy film joining Netflix; plot details are limited so far.", added: "2026-12-15" },
+  { d: "2026-12-15", t: "My Next Guest Needs No Introduction With David Letterman", sub: "Season 7", type: "show", p: "Netflix", g: ["Comedy"], b: "David Letterman returns with a new season of in-depth celebrity interviews.", added: "2026-12-15" },
+  { d: "2026-12-22", t: "Oz Pearlman: Magic of the Mind", type: "movie", p: "Netflix", g: ["Comedy"], b: "A 2026 special from the mentalist Oz Pearlman; details are limited so far.", added: "2026-12-15" }
 ];
 
 var GENRES = ["Drama", "Comedy", "Suspense", "Horror", "Sci-Fi", "Action", "Animation", "Romance", "Fantasy", "Family"];
@@ -616,7 +622,10 @@ var DESC = {
   "The Hunting Wives": "The suburban thriller returns for a second season.",
   "A Good Girl's Guide to Murder": "The teen mystery series returns for a second season.",
   "In Waves": "An animated drama about two teens in surf culture who face a tragedy.",
-  "Ray Gunn": "Brad Bird's animated retrofuture detective story with a noir feel."
+  "Ray Gunn": "Brad Bird's animated retrofuture detective story with a noir feel.",
+  "Three Identical Strangers": "A documentary about triplets separated at birth who discover each other by chance as young men.",
+  "Edward Scissorhands": "Tim Burton's gothic fairy tale about a gentle artificial man with scissors for hands who is taken in by a suburban family.",
+  "Shrek": "A grumpy ogre sets out to rescue a princess for a pint-sized lord and ends up with an unlikely band of companions."
 };
 
 var META = {};
