@@ -147,7 +147,7 @@ footer p { margin: 0; max-width: 75ch; }
       <p class="sub">The best-reviewed titles on the big US streamers, and what landed this month.</p>
     </div>
     <div>
-      <div class="stamp">Data checked <b>Dec 19, 2026</b><span class="tl"><br>Today is <b id="today"></b></span></div>
+      <div class="stamp">Data checked <b>Dec 20, 2026</b><span class="tl"><br>Today is <b id="today"></b></span></div>
       <nav class="jump" aria-label="Sections"><a href="#top">Top rated</a><a href="#new">New this month</a></nav>
     </div>
   </header>
@@ -219,6 +219,14 @@ var PLAT_COLOR = {
 
 /* s = Rotten Tomatoes critics %, est = older title scored from prior knowledge, added = date first added (shows a NEW badge for 3 days) */
 var TOP = [
+  { t: "Percy Jackson and the Olympians", sub: "Season 3", type: "show", p: "Disney+", g: ["Fantasy", "Family", "Action"], s: 97, est: 1, added: "2026-12-20" },
+  { t: "Only Murders in the Building", sub: "Season 6", type: "show", p: "Hulu", g: ["Comedy", "Suspense"], s: 93, est: 1, added: "2026-12-20" },
+  { t: "Bad Monkey", sub: "Season 2", type: "show", p: "Apple TV", g: ["Comedy", "Suspense"], s: 96, est: 1, added: "2026-12-20" },
+  { t: "TED: The Animated Series", sub: "Season 1", type: "show", p: "Peacock", g: ["Animation", "Comedy"], s: 70, added: "2026-12-20" },
+  { t: "Unaccustomed Earth", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama"], s: 73, added: "2026-12-20" },
+  { t: "C.B. Strike: The Running Grave", sub: "Latest case", type: "show", p: "HBO Max", g: ["Suspense", "Drama"], s: 77, added: "2026-12-20" },
+  { t: "Timberlake", sub: "Season 1", type: "show", p: "Apple TV", g: ["Drama"], s: 57, added: "2026-12-20" },
+  { t: "The Murder of JonBenét Ramsey", sub: "Limited series", type: "show", p: "Netflix", g: ["Drama", "Suspense"], s: 56, added: "2026-12-20" },
   { t: "Yellowjackets", sub: "Season 4", type: "show", p: "Paramount+", g: ["Suspense", "Drama"], s: 78, added: "2026-12-01" },
   { t: "Silo", sub: "Season 3", type: "show", p: "Apple TV", g: ["Sci-Fi", "Drama"], s: 96 },
   { t: "Invincible", sub: "Season 4", type: "show", p: "Prime Video", g: ["Animation", "Sci-Fi", "Action"], s: 100 },
@@ -350,11 +358,11 @@ var TOP = [
   { t: "The Gentlemen", sub: "Season 2", type: "show", p: "Netflix", g: ["Comedy", "Action"], s: 87, added: "2026-12-07" },
   { t: "The Four Seasons", sub: "Season 2", type: "show", p: "Netflix", g: ["Comedy", "Drama"], s: 85, added: "2026-12-07" },
   { t: "My Brilliant Career", sub: "Limited series", type: "show", p: "Netflix", g: ["Drama", "Romance"], s: 88, added: "2026-12-07" },
-  { t: "Pride and Prejudice", sub: "Limited series", type: "show", p: "Netflix", g: ["Romance", "Drama"], s: 76, added: "2026-12-07" },
+  { t: "Pride and Prejudice", sub: "Limited series", type: "show", p: "Netflix", g: ["Romance", "Drama"], s: 64, added: "2026-12-07" },
   { t: "The Hunting Wives", sub: "Season 2", type: "show", p: "Netflix", g: ["Suspense", "Drama"], s: 89, added: "2026-12-07" },
   { t: "A Good Girl's Guide to Murder", sub: "Season 2", type: "show", p: "Netflix", g: ["Suspense", "Drama"], s: 88, added: "2026-12-07" },
   { t: "In Waves", sub: "2026", type: "movie", p: "Netflix", g: ["Animation", "Drama"], s: 90, added: "2026-12-11" },
-  { t: "Ray Gunn", sub: "2026", type: "movie", p: "Netflix", g: ["Animation", "Sci-Fi"], s: 92, added: "2026-12-11" },
+  { t: "Ray Gunn", sub: "2026", type: "movie", p: "Netflix", g: ["Animation", "Sci-Fi"], s: 91, added: "2026-12-11" },
   { t: "Three Identical Strangers", sub: "2018", type: "movie", p: "Netflix", g: ["Drama"], s: 96, added: "2026-12-15" },
   { t: "Edward Scissorhands", sub: "1990", type: "movie", p: "Netflix", g: ["Fantasy", "Romance"], s: 93, added: "2026-12-15" },
   { t: "Shrek", sub: "2001", type: "movie", p: "Netflix", g: ["Animation", "Comedy", "Family"], s: 89, added: "2026-12-15" },
@@ -365,29 +373,29 @@ var TOP = [
 var NEW = [
   { d: "2026-12-01", t: "Trinity", sub: "Season 1", type: "show", p: "Netflix", g: ["Suspense", "Drama"], b: "A thriller from Jed Mercurio in which a submarine commander uncovers secrets tied to a US defense secretary.", added: "2026-12-02" },
   { d: "2026-12-01", t: "Collect & Praise", sub: "Season 1", type: "show", p: "Netflix", g: ["Comedy"], b: "A comedy from Druski about a money-minded megachurch pastor and his chaotic deacon.", added: "2026-12-02" },
-  { d: "2026-12-02", t: "Bad Monkey", sub: "Season 2", type: "show", p: "Apple TV", g: ["Comedy", "Suspense"], b: "The offbeat Florida crime comedy returns for a second season.", added: "2026-12-01" },
+  { d: "2026-12-02", t: "Bad Monkey", sub: "Season 2", type: "show", p: "Apple TV", g: ["Comedy", "Suspense"], b: "The offbeat Florida crime comedy returns for a second season.", s: 96, added: "2026-12-01" },
   { d: "2026-12-02", t: "The Man With the Bag", type: "movie", p: "Prime Video", g: ["Comedy", "Family"], b: "A holiday comedy in which Arnold Schwarzenegger plays Santa, who teams up with a local criminal to recover a stolen sack of presents.", added: "2026-12-01" },
   { d: "2026-12-02", t: "In a Holidaze", type: "movie", p: "Netflix", g: ["Romance", "Comedy"], b: "A woman stuck in a Christmas time loop has to confess her feelings to a crush.", added: "2026-12-01" },
   { d: "2026-12-02", t: "World War II: Behind Enemy Lines", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama"], b: "A docuseries narrated by Josh Brolin following one US Army unit from D-Day to V-E Day.", added: "2026-12-01" },
-  { d: "2026-12-03", t: "Pride and Prejudice", sub: "Season 1", type: "show", p: "Netflix", g: ["Romance", "Drama"], b: "A six-part adaptation of the Jane Austen novel with Emma Corrin and Jack Lowden.", added: "2026-12-01" },
+  { d: "2026-12-03", t: "Pride and Prejudice", sub: "Season 1", type: "show", p: "Netflix", g: ["Romance", "Drama"], b: "A six-part adaptation of the Jane Austen novel with Emma Corrin and Jack Lowden.", s: 64, added: "2026-12-01" },
   { d: "2026-12-03", t: "My Crazy Feminist Girlfriend", type: "movie", p: "Netflix", g: ["Romance", "Comedy"], b: "A rom-com in which a man's ex becomes an outspoken feminist and the two clash over love and rights.", added: "2026-12-03" },
   { d: "2026-12-04", t: "Selling Sunset", sub: "Season 10", type: "show", p: "Netflix", g: ["Drama"], b: "The real-estate reality series returns with new and returning agents.", added: "2026-12-01" },
   { d: "2026-12-04", t: "14th", type: "movie", p: "Netflix", g: ["Drama"], b: "Ava DuVernay's documentary examines the 14th Amendment and the question of who belongs.", added: "2026-12-01" },
   { d: "2026-12-04", t: "Love Is Blind: South Africa", sub: "Season 1", type: "show", p: "Netflix", g: ["Romance"], b: "The first African edition of the dating reality series.", added: "2026-12-02" },
   { d: "2026-12-07", t: "Bob's Burgers: On the Fort Day of Christmas", sub: "Special", type: "show", p: "Hulu", g: ["Animation", "Comedy", "Family"], b: "A Christmas special from the Belcher family.", added: "2026-12-02" },
-  { d: "2026-12-08", t: "Only Murders in the Building", sub: "Season 6", type: "show", p: "Hulu", g: ["Comedy", "Suspense"], b: "The trio heads to London to investigate a new murder in the sixth season.", added: "2026-12-01" },
+  { d: "2026-12-08", t: "Only Murders in the Building", sub: "Season 6", type: "show", p: "Hulu", g: ["Comedy", "Suspense"], b: "The trio heads to London to investigate a new murder in the sixth season.", s: 93, added: "2026-12-01" },
   { d: "2026-12-09", t: "Maxton Hall: The World Between Us", sub: "Season 3", type: "show", p: "Prime Video", g: ["Romance", "Drama"], b: "The final season of the teen romance drama, set around Oxford plans.", added: "2026-12-01" },
-  { d: "2026-12-10", t: "The Murder of JonBenét Ramsey", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama", "Suspense"], b: "A dramatization of the Ramsey family before and after the 1996 murder, starring Melissa McCarthy and Clive Owen.", added: "2026-12-01" },
+  { d: "2026-12-10", t: "The Murder of JonBenét Ramsey", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama", "Suspense"], b: "A dramatization of the Ramsey family before and after the 1996 murder, starring Melissa McCarthy and Clive Owen.", s: 56, added: "2026-12-01" },
   { d: "2026-12-10", t: "Longlegs", type: "movie", p: "Netflix", g: ["Horror", "Suspense"], b: "A rookie FBI agent hunts a serial killer played by Nicolas Cage.", added: "2026-12-01" },
   { d: "2026-12-11", t: "Bad Day", type: "movie", p: "Netflix", g: ["Comedy"], b: "Cameron Diaz stars as a single mom trying to keep a promise to her daughter on a chaotic day.", added: "2026-12-01" },
   { d: "2026-12-11", t: "In Waves", type: "movie", p: "Netflix", g: ["Animation", "Drama"], b: "An animated drama about two teens in surf culture who face a tragedy.", s: 90, added: "2026-12-01" },
-  { d: "2026-12-11", t: "Timberlake", sub: "Season 1", type: "show", p: "Apple TV", g: ["Drama"], b: "A four-part documentary on Justin Timberlake's life and career using archival footage and interviews.", added: "2026-12-01" },
+  { d: "2026-12-11", t: "Timberlake", sub: "Season 1", type: "show", p: "Apple TV", g: ["Drama"], b: "A four-part documentary on Justin Timberlake's life and career using archival footage and interviews.", s: 57, added: "2026-12-01" },
   { d: "2026-12-11", t: "Tantara", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama", "Romance"], b: "A Korean drama set in 1970s showbiz, with Song Hye-kyo and Gong Yoo, released in three parts.", added: "2026-12-02" },
   { d: "2026-12-16", t: "The Cage", sub: "Season 2", type: "show", p: "Netflix", g: ["Drama", "Action"], b: "An MMA fighter faces jealousy and rivalry that threaten to bring him down.", added: "2026-12-03" },
   { d: "2026-12-16", t: "The Faithful Gathering", type: "movie", p: "Netflix", g: ["Comedy"], b: "A young couple hosts a small group and ends up with chaos, blending stand-up and fiction.", added: "2026-12-03" },
-  { d: "2026-12-17", t: "Ted: The Animated Series", sub: "Season 1", type: "show", p: "Peacock", g: ["Animation", "Comedy"], b: "An animated comedy series based on the Ted franchise.", added: "2026-12-01" },
-  { d: "2026-12-18", t: "Frisco King", sub: "Season 1", type: "show", p: "Paramount+", g: ["Drama"], b: "A new Paramount+ series starring Samuel L. Jackson; plot details are limited so far.", added: "2026-12-01" },
-  { d: "2026-12-18", t: "Ray Gunn", type: "movie", p: "Netflix", g: ["Animation", "Sci-Fi"], b: "Brad Bird's animated retrofuture detective story, with voices including Sam Rockwell and Scarlett Johansson.", s: 92, added: "2026-12-01" },
+  { d: "2026-12-17", t: "Ted: The Animated Series", sub: "Season 1", type: "show", p: "Peacock", g: ["Animation", "Comedy"], b: "An animated comedy series based on the Ted franchise.", s: 70, added: "2026-12-01" },
+  { d: "2026-12-18", t: "Frisco King", sub: "Season 1", type: "show", p: "Paramount+", g: ["Drama"], b: "A new Paramount+ series starring Samuel L. Jackson; plot details are limited so far.", s: 47, added: "2026-12-01" },
+  { d: "2026-12-18", t: "Ray Gunn", type: "movie", p: "Netflix", g: ["Animation", "Sci-Fi"], b: "Brad Bird's animated retrofuture detective story, with voices including Sam Rockwell and Scarlett Johansson.", s: 91, added: "2026-12-01" },
   { d: "2026-12-18", t: "Another Disaster Holiday", type: "movie", p: "Netflix", g: ["Comedy", "Family"], b: "A jinxed dad plans to crash his ex's vacation using his wife's babymoon as cover.", added: "2026-12-03" },
   { d: "2026-12-18", t: "Maestro in Blue", sub: "Season 4", type: "show", p: "Netflix", g: ["Drama"], b: "On the island of Paxos, Sofia's criminal dealings put her family on a collision course with a grieving widow.", added: "2026-12-03" },
   { d: "2026-12-20", t: "The Åre Murders", sub: "Season 2", type: "show", p: "Netflix", g: ["Suspense", "Drama"], b: "Two investigators look into the death of a polarizing businesswoman.", added: "2026-12-03" },
@@ -401,14 +409,14 @@ var NEW = [
   { d: "2026-12-07", t: "Lee Cronin's The Mummy", type: "movie", p: "Prime Video", g: ["Horror"], b: "A new horror take on the mummy legend, arriving on Prime Video.", added: "2026-12-04" },
   { d: "2026-12-09", t: "Renfield", type: "movie", p: "Netflix", g: ["Comedy", "Horror", "Action"], b: "A horror-comedy about Dracula's long-suffering assistant, with Nicolas Cage as the count.", added: "2026-12-04" },
   { d: "2026-12-14", t: "The Strangers: Chapter 3", type: "movie", p: "Prime Video", g: ["Horror", "Suspense"], b: "The third chapter of the Strangers horror series arrives on Prime Video.", added: "2026-12-04" },
-  { d: "2026-12-16", t: "Beast Games", sub: "Season 3", type: "show", p: "Prime Video", g: ["Drama"], b: "The large-scale competition series returns for a third season.", added: "2026-12-04" },
+  { d: "2026-12-16", t: "Beast Games", sub: "Season 3", type: "show", p: "Prime Video", g: ["Drama"], b: "The large-scale competition series returns for a third season.", s: 49, added: "2026-12-04" },
   { d: "2026-12-21", t: "Alien: Romulus", type: "movie", p: "HBO Max", g: ["Sci-Fi", "Horror"], b: "The Alien franchise entry about young colonists facing a deadly creature arrives on HBO Max.", added: "2026-12-04" },
   { d: "2026-12-27", t: "The Rivals of Amziah King", type: "movie", p: "Hulu", g: ["Drama", "Action"], b: "A neo-western starring Matthew McConaughey, streaming after its theatrical release earlier this year.", added: "2026-12-04" },
   { d: "2026-12-28", t: "Mortal Kombat II", type: "movie", p: "Prime Video", g: ["Action", "Fantasy"], b: "The fighting-game sequel arrives on Prime Video.", s: 63, added: "2026-12-04" },
   { d: "2026-12-04", t: "Diary of a Wimpy Kid Christmas: The Getaway", type: "movie", p: "Disney+", g: ["Animation", "Comedy", "Family"], b: "A holiday-season animated outing for the Heffley family, premiering on Disney+.", added: "2026-12-05" },
   { d: "2026-12-05", t: "Dr. Seuss' The Grinch", type: "movie", p: "Netflix", g: ["Animation", "Family", "Comedy"], b: "The animated holiday tale of a grump who tries to spoil Christmas for the town below.", added: "2026-12-05" },
   { d: "2026-12-07", t: "You, Me & Tuscany", type: "movie", p: "Netflix", g: ["Romance", "Comedy"], b: "A romantic comedy set in Tuscany; plot details are limited so far.", added: "2026-12-05" },
-  { d: "2026-12-07", t: "C.B. Strike: The Running Grave", type: "show", p: "HBO Max", g: ["Suspense", "Drama"], b: "The next case for private detective Cormoran Strike and his partner arrives on HBO Max.", added: "2026-12-05" },
+  { d: "2026-12-07", t: "C.B. Strike: The Running Grave", type: "show", p: "HBO Max", g: ["Suspense", "Drama"], b: "The next case for private detective Cormoran Strike and his partner arrives on HBO Max.", s: 77, added: "2026-12-05" },
   { d: "2026-12-07", t: "Batman: Knightfall Part 1", type: "movie", p: "HBO Max", g: ["Animation", "Action"], b: "An animated Batman story arriving on HBO Max; plot details are limited so far.", added: "2026-12-05" },
   { d: "2026-12-11", t: "GARFIELD", type: "movie", p: "Paramount+", g: ["Animation", "Family", "Comedy"], b: "The lasagna-loving orange cat arrives on Paramount+ in a family animated film.", added: "2026-12-05" },
   { d: "2026-12-11", t: "Jean-Michel Basquiat", type: "movie", p: "Netflix", g: ["Drama"], b: "A documentary about the artist Jean-Michel Basquiat.", added: "2026-12-05" },
@@ -426,7 +434,7 @@ var NEW = [
   { d: "2026-12-14", t: "Monkey Man", type: "movie", p: "Peacock", g: ["Action", "Suspense"], b: "Dev Patel stars in a revenge action thriller set in an underworld city.", added: "2026-12-07" },
   { d: "2026-12-18", t: "Tulsa King", sub: "Season 4 finale", type: "show", p: "Paramount+", g: ["Drama", "Action"], b: "The fourth season wraps up with its finale.", added: "2026-12-07" },
   { d: "2026-12-03", t: "The Dog Stars", type: "movie", p: "Hulu", g: ["Sci-Fi", "Drama"], b: "A young pilot risks everything searching for a world beyond his own in an abandoned, unforgiving landscape.", added: "2026-12-08" },
-  { d: "2026-12-04", t: "Percy Jackson and the Olympians", sub: "Season 3", type: "show", p: "Disney+", g: ["Fantasy", "Family", "Action"], b: "The third season builds toward its finale, with Percy racing to rescue Annabeth from Kronos.", added: "2026-12-08" },
+  { d: "2026-12-04", t: "Percy Jackson and the Olympians", sub: "Season 3", type: "show", p: "Disney+", g: ["Fantasy", "Family", "Action"], b: "The third season builds toward its finale, with Percy racing to rescue Annabeth from Kronos.", s: 97, added: "2026-12-08" },
   { d: "2026-12-12", t: "Eastbound & Down", sub: "Seasons 1-4", type: "show", p: "Netflix", g: ["Comedy"], b: "The full run of the comedy about a washed-up pitcher joins Netflix.", added: "2026-12-08" },
   { d: "2026-12-14", t: "Girls Like Girls", type: "movie", p: "Netflix", g: ["Romance", "Drama"], b: "A Focus Features film arriving on Netflix; plot details are limited so far.", added: "2026-12-08" },
   { d: "2026-12-17", t: "Scandal", sub: "Seasons 1-7", type: "show", p: "Paramount+", g: ["Drama", "Suspense"], b: "The full run of the Washington political drama joins Paramount+.", added: "2026-12-08" },
@@ -462,7 +470,7 @@ var NEW = [
   { d: "2026-12-30", t: "Book Club: The Next Chapter", type: "movie", p: "Netflix", g: ["Comedy"], b: "The 2023 comedy sequel about a group of friends joins Netflix.", added: "2026-12-12" },
   { d: "2026-12-14", t: "Here Come the Irish", sub: "Season 3", type: "show", p: "Peacock", g: ["Comedy"], b: "The third season premieres, with new episodes arriving weekly.", added: "2026-12-13" },
   { d: "2026-12-17", t: "Quiztopia", sub: "Season 1", type: "show", p: "Netflix", g: ["Comedy"], b: "A new Netflix quiz-style series; plot details are limited so far.", added: "2026-12-13" },
-  { d: "2026-12-17", t: "Unaccustomed Earth", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama"], b: "A new Netflix series arriving mid-month; plot details are limited so far.", added: "2026-12-13" },
+  { d: "2026-12-17", t: "Unaccustomed Earth", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama"], b: "A new Netflix series arriving mid-month; plot details are limited so far.", s: 73, added: "2026-12-13" },
   { d: "2026-12-21", t: "Good Witch", sub: "Seasons 1-7", type: "show", p: "Hulu", g: ["Drama", "Fantasy", "Family"], b: "The full run of the family series about a small-town witch joins Hulu.", added: "2026-12-13" },
   { d: "2026-12-15", t: "Sunshine Girls", sub: "Season 1", type: "show", p: "Netflix", g: ["Drama"], b: "A teen series about a freshman moving from New York City to California and starting at Valley High.", added: "2026-12-14" },
   { d: "2026-12-17", t: "Hide and See", sub: "Season 1", type: "show", p: "Netflix", g: ["Suspense", "Drama"], b: "A Turkish series in which a murder lands on the desk of a journalist in a small town.", added: "2026-12-14" },
@@ -483,7 +491,11 @@ var NEW = [
   { d: "2026-12-17", t: "Trespass", type: "movie", p: "Netflix", g: ["Suspense"], b: "A home-invasion thriller with Nicolas Cage and Nicole Kidman.", added: "2026-12-17" },
   { d: "2026-12-18", t: "Crappy Birthday To You", type: "movie", p: "Netflix", g: ["Comedy"], b: "An Argentine comedy in which a couple's cancelled party brings in a medium who exposes secrets.", added: "2026-12-17" },
   { d: "2026-12-18", t: "Kung Fu Panda 3", type: "movie", p: "Netflix", g: ["Animation","Family","Comedy"], b: "Po's third animated martial-arts adventure joins Netflix.", added: "2026-12-17" },
-  { d: "2026-12-20", t: "Supernova", type: "movie", p: "Netflix", g: ["Drama"], b: "Colin Firth and Stanley Tucci take a road trip after an early-onset dementia diagnosis.", added: "2026-12-17" }
+  { d: "2026-12-20", t: "Supernova", type: "movie", p: "Netflix", g: ["Drama"], b: "Colin Firth and Stanley Tucci take a road trip after an early-onset dementia diagnosis.", added: "2026-12-17" },
+  { d: "2026-12-20", t: "Teen Titans Go!", sub: "Season 9", type: "show", p: "HBO Max", g: ["Animation", "Comedy", "Family"], b: "New episodes of the animated superhero comedy arrive.", added: "2026-12-20" },
+  { d: "2026-12-28", t: "CoComelon", sub: "Season 16", type: "show", p: "Netflix", g: ["Animation", "Family"], b: "A new season of the preschool nursery-rhyme series arrives.", added: "2026-12-20" },
+  { d: "2026-12-29", t: "Beyond the Gates", sub: "Season 3", type: "show", p: "Paramount+", g: ["Drama"], b: "The soap drama returns for a third season; plot details are limited so far.", added: "2026-12-20" },
+  { d: "2026-12-21", t: "The Confidence Man", sub: "Season 1", type: "show", p: "Disney+", g: ["Drama"], b: "A new Disney+ series arriving on December 21; plot details are limited so far.", added: "2026-12-20" }
 ];
 
 var GENRES = ["Drama", "Comedy", "Suspense", "Horror", "Sci-Fi", "Action", "Animation", "Romance", "Fantasy", "Family"];
@@ -495,6 +507,14 @@ var PLATS = ["Netflix", "HBO Max", "Prime Video", "Hulu", "Disney+", "Apple TV",
 var TMDB_KEY = "66304acc3bb345483943df68774b3433";
 
 var DESC = {
+  "Percy Jackson and the Olympians": "The young demigod races to save his friend while a Titan threat grows in the third season of the Greek-myth adventure.",
+  "Only Murders in the Building": "The podcasting trio takes its amateur sleuthing to London for a fresh mystery.",
+  "Bad Monkey": "A laid-back Florida crime comedy returns for another offbeat case.",
+  "TED: The Animated Series": "An animated comedy spun off from the foul-mouthed talking teddy bear franchise.",
+  "Unaccustomed Earth": "A drama series now on Netflix; this guide keeps the description general.",
+  "C.B. Strike: The Running Grave": "Private detective Cormoran Strike and his partner take on another case in this British crime drama.",
+  "Timberlake": "A four-part documentary tracing Justin Timberlake's life and career through archival footage and interviews.",
+  "The Murder of JonBenét Ramsey": "A dramatization of the Ramsey family before and after the 1996 killing, with Melissa McCarthy and Clive Owen.",
   "Upload": "A comedy about people whose consciousness is uploaded into a luxury digital afterlife, now in its fourth season.",
   "Mortal Kombat II": "The video-game fighting sequel pits Earthrealm champions against another deadly tournament.",
   "Star Wars: Maul \u2013 Shadow Lord": "An animated Star Wars series following the former Sith Lord Maul.",
